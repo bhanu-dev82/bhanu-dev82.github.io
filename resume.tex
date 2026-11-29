@@ -1,0 +1,164 @@
+% Canonical one-page résumé — AI-Native Product Engineer
+% Compile: tectonic resume.tex
+% Output used by the portfolio: resumes/Bhanu_Nagpure_Resume.pdf
+% Author: Bhanu Nagpure
+% License: MIT
+
+\documentclass[letterpaper,10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[left=0.45in,top=0.40in,right=0.45in,bottom=0.40in]{geometry}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-4pt}]
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small #1 & \small #2 \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.12in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.16in, label=\textbullet]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE\bfseries\scshape Bhanu Nagpure} \\[3pt]
+    {\small\textbf{AI-Native Product Engineer} \;---\; Android $\cdot$ Flutter $\cdot$ On-Device AI} \\[3pt]
+    \small +91 982-210-7989 $|$
+    \href{mailto:bhanunagpure453@gmail.com}{\underline{bhanunagpure453@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/bhanunagpure/}{\underline{linkedin.com/in/bhanunagpure}} $|$
+    \href{https://github.com/bhanu-dev82}{\underline{github.com/bhanu-dev82}} $|$
+    \href{https://bhanu-dev82.github.io}{\underline{bhanu-dev82.github.io}}
+\end{center}
+
+\vspace{-2pt}
+
+\section{Summary}
+\small{I turn ambiguous product ideas into tested Android and Flutter apps on Google Play, including private on-device LLM products. Three years building mobile software across internships and an independent studio. I select models and coding agents by task, then own architecture, verification, and release quality --- not just generation.}
+\vspace{-6pt}
+
+\section{Technical Skills}
+\resumeSubHeadingListStart
+  \item\small{
+    \textbf{Android:} Kotlin, Jetpack Compose, Hilt, CameraX, WorkManager, Coroutines \& Flow, Room, Proto DataStore \\[1pt]
+    \textbf{Flutter:} Dart, Riverpod, Clean Architecture, go\_router, ML Kit, Drift \\[1pt]
+    \textbf{On-device AI:} LiteRT-LM, GGUF runtimes, Gemma, MediaPipe FaceMesh, ML Kit OCR \\[1pt]
+    \textbf{Product \& release:} Firebase (Auth, Firestore, Crashlytics), RevenueCat, AdMob, Play Console, GitHub Actions \\[1pt]
+    \textbf{Languages:} Kotlin, Dart, Python, Java, SQL
+  }
+\resumeSubHeadingListEnd
+\vspace{-4pt}
+
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Founder \& Lead Mobile Engineer}{Aug 2025 -- Present}
+    {Devanshu Studios}{Remote}
+    \resumeItemListStart
+      \resumeItem{Shipped \textbf{PyMaster} (\href{https://play.google.com/store/apps/details?id=com.devanshustudios.pymaster}{\underline{live on Google Play}}): 50k+ LOC Flutter Python-learning product. Riverpod, offline-first sync to Firebase, RevenueCat billing, AdMob, Crashlytics.}
+      \resumeItem{Shipped \textbf{Chakuli} (\href{https://play.google.com/store/apps/details?id=com.devanshustudios.chakuli}{\underline{live on Google Play}}): privacy-first Kotlin/Compose assistant running on-device LLMs via \textbf{LiteRT-LM} and GGUF --- no cloud inference. Hilt, Proto DataStore, WorkManager model downloads, CameraX, encrypted storage.}
+      \resumeItem{Shipped \textbf{Keepary} (\href{https://play.google.com/store/apps/details?id=com.devanshustudios.keepary}{\underline{live on Google Play}}): Flutter document scanner with on-device ML Kit OCR and local PDF tools; no cloud account required.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Open-Source Contributor}{Feb 2025 -- Present}
+    {Scribe-Android (Wikimedia ecosystem)}{Remote}
+    \resumeItemListStart
+      \resumeItem{Contributed Kotlin tablet keyboard layouts for 7+ languages and maintainability work on the KeyHandler module.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Globalink Research Intern}{Apr 2024 -- Oct 2024}
+    {Mitacs / Athabasca University}{Alberta, Canada}
+    \resumeItemListStart
+      \resumeItem{Sole developer of a Flutter field-trip app (Android, iOS, web) with Firebase and OpenStreetMap; presented at the TRESL Lab International Symposium.}
+      \resumeItem{Built a BERT/Transformers text-ideology prototype for researcher validation (reported 95\% accuracy).}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Software Developer Intern}{Oct 2022 -- May 2024}
+    {BETIC-GHRCE}{Nagpur, India}
+    \resumeItemListStart
+      \resumeItem{Built Android (Kotlin/Java) dental-screening prototypes with \textbf{MediaPipe FaceMesh}; contributed to the granted TMJ examination patent (IN 579268).}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-4pt}
+
+\section{Selected Public Engineering}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Aegis-Edge} $|$ \emph{Kotlin, Jetpack Compose, LiteRT-LM, Gemma 4, CameraX}}{2026}
+    \resumeItemListStart
+      \resumeItem{Offline Android disaster-triage app: multimodal on-device inference (photo, audio, text) and START-protocol structured output. \href{https://github.com/bhanu-dev82/aegis-edge}{\underline{github.com/bhanu-dev82/aegis-edge}}}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {\textbf{Anvil PDF Forge} $|$ \emph{multi-service async PDF pipeline}}{2026}
+    \resumeItemListStart
+      \resumeItem{Six-service asynchronous merge/split/compress pipeline; public source. \href{https://github.com/bhanu-dev82/Anvil}{\underline{github.com/bhanu-dev82/Anvil}}}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-4pt}
+
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {G H Raisoni College of Engineering}{Nagpur, India}
+    {B.Tech, Computer Science \& Engineering $|$ CGPA 8.7 / 10.0}{Dec 2021 -- Jun 2025}
+\resumeSubHeadingListEnd
+\vspace{-4pt}
+
+\section{Patents, Publications \& Awards}
+\resumeSubHeadingListStart
+  \item\small{
+    \textbf{Patent (granted):} Tool for TMJ examination and muscle activity detection. India, IN 579268 (Pub.\ 202321022476), issued Jan 2026. \\[1pt]
+    \textbf{Patent (pending):} AI-based portable device for dental disease detection. App.\ 202421006731. \\[1pt]
+    \textbf{Papers:} Autonomous floating garbage collection (ACM ICACS 2024). V-Safe-Anywhere wearable safety (IGI Global, 2024). \\[1pt]
+    \textbf{Awards:} Avishkar 2024 (3rd); BIREC E-YUVA grant; MEDIC 2022 (IIT Bombay); DIPEX \& SRISHTI 2023 runner-up.
+  }
+\resumeSubHeadingListEnd
+\vspace{-4pt}
+
+\section{Writing}
+\resumeSubHeadingListStart
+  \item\small{
+    Production postmortems on shipping Play apps: \textit{``I Didn't Stress Test My Native Ads. My App Paid the Price.''} and \textit{``Why I Stopped Building Apps and Started Building an Engine in Flutter.''} \href{https://medium.com/@bhanu.r.nagpure.8082}{\underline{medium.com/@bhanu.r.nagpure.8082}}
+  }
+\resumeSubHeadingListEnd
+
+\end{document}

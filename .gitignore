@@ -3,3 +3,11 @@ __pycache__/
 .venv/
 artifacts/
 .hoplite/archive/
+
+# LaTeX build junk (keep the compiled résumé PDF)
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls

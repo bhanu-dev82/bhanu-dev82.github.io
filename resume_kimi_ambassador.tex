@@ -1,0 +1,166 @@
+% One-page materials pack — Kimi Global Ambassador Program
+% Same visual system as resume.tex (Tectonic / Latin Modern)
+% Compile: tectonic resume_kimi_ambassador.tex
+% Author: Bhanu Nagpure
+
+\documentclass[letterpaper,10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[left=0.45in,top=0.40in,right=0.45in,bottom=0.40in]{geometry}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-4pt}]
+
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small #1 & \small #2 \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.12in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.16in, label=\textbullet]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE\bfseries\scshape Bhanu Nagpure} \\[3pt]
+    {\small\textbf{AI-Native Product Engineer} \;---\; Technical Creator \;---\; India} \\[2pt]
+    {\small Materials for the Kimi Global Ambassador Program} \\[3pt]
+    \small +91 982-210-7989 $|$
+    \href{mailto:bhanunagpure453@gmail.com}{\underline{bhanunagpure453@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/bhanunagpure/}{\underline{linkedin.com/in/bhanunagpure}} $|$
+    \href{https://github.com/bhanu-dev82}{\underline{github.com/bhanu-dev82}} \\[1pt]
+    \href{https://bhanu-dev82.github.io}{\underline{bhanu-dev82.github.io}} $|$
+    \href{https://medium.com/@bhanu.r.nagpure.8082}{\underline{medium.com/@bhanu.r.nagpure.8082}} $|$
+    \href{https://play.google.com/store/apps/developer?id=Devanshu+Studios}{\underline{Play: Devanshu Studios}}
+\end{center}
+
+\vspace{-2pt}
+
+\section{Why this pack}
+\small{I ship Android and Flutter products with AI --- including private on-device LLMs --- then publish the method so other builders can follow it. I pick models and coding agents by task, verify the output, and own architecture and Play-release quality. I want to do that in public for Kimi: tutorials that actually ship, honest product feedback from on-device and agentic work, and a local India builder community around practical AI.}
+\vspace{-6pt}
+
+\section{How I work with AI}
+\resumeSubHeadingListStart
+  \item\small{
+    \textbf{Practice:} Orchestrate cloud and on-device models by task (coding agents, long-horizon workflows, local SLMs). The model is output. I own tests, privacy, and release. \\[1pt]
+    \textbf{Stack:} Kotlin, Jetpack Compose, Flutter/Dart, Python, LiteRT-LM, GGUF, Gemma, MediaPipe, ML Kit, Firebase, GitHub Actions \\[1pt]
+    \textbf{What I can contribute:} technical tutorials that ship; case studies from Play apps and hackathons; feedback from on-device + agentic product work; India (Nagpur) indie-builder community
+  }
+\resumeSubHeadingListEnd
+\vspace{-4pt}
+
+\section{Products shipped with AI}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Founder \& Lead Mobile Engineer}{Aug 2025 -- Present}
+    {Devanshu Studios}{Remote}
+    \resumeItemListStart
+      \resumeItem{\textbf{Chakuli} (\href{https://play.google.com/store/apps/details?id=com.devanshustudios.chakuli}{\underline{live on Google Play}}): privacy-first Kotlin/Compose assistant. On-device LLMs via LiteRT-LM and GGUF --- no cloud inference. Agent-skills system, WorkManager model downloads, CameraX, encrypted storage.}
+      \resumeItem{\textbf{PyMaster} (\href{https://play.google.com/store/apps/details?id=com.devanshustudios.pymaster}{\underline{live on Google Play}}): 50k+ LOC Flutter Python-learning product with an AI tutor, Riverpod, offline-first Firebase sync, RevenueCat, Crashlytics.}
+      \resumeItem{\textbf{Keepary} (Play closed testing): Flutter document scanner --- on-device ML Kit OCR, local PDF tools, no cloud account.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-4pt}
+
+\section{Open source \& AI-created public work}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Aegis-Edge} $|$ \emph{on-device Gemma 4, Kotlin, Compose, LiteRT-LM}}{2026}
+    \resumeItemListStart
+      \resumeItem{Offline Android disaster triage: photo, audio, and text in; START-protocol structured output. Weekend build, public repo. \href{https://github.com/bhanu-dev82/aegis-edge}{\underline{github.com/bhanu-dev82/aegis-edge}}}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {\textbf{Anvil PDF Forge} $|$ \emph{agentic weekend pipeline, live demo}}{2026}
+    \resumeItemListStart
+      \resumeItem{Six-service merge/split/compress system with a live demo and source. Built with coding agents under my architecture and review. \href{https://github.com/bhanu-dev82/Anvil}{\underline{github.com/bhanu-dev82/Anvil}}}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {\textbf{Rote Playoffs} $|$ \emph{measured agent procedures}}{2026}
+    \resumeItemListStart
+      \resumeItem{38-procedure study of agentic coding: what held, what failed, timestamped artifacts. \href{https://github.com/bhanu-dev82/rote-play-artifacts}{\underline{github.com/bhanu-dev82/rote-play-artifacts}}}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {\textbf{Scribe-Android} $|$ \emph{Wikimedia ecosystem, Kotlin}}{2025 -- Present}
+    \resumeItemListStart
+      \resumeItem{Tablet keyboard layouts for 7+ languages; KeyHandler maintainability. \href{https://github.com/scribe-org/Scribe-Android}{\underline{github.com/scribe-org/Scribe-Android}}}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-4pt}
+
+\section{Technical writing}
+\resumeSubHeadingListStart
+  \item\small{
+    Production postmortems other builders can follow: \\[1pt]
+    \textit{``I Didn't Stress Test My Native Ads. My App Paid the Price.''} \quad
+    \textit{``Why I Stopped Building Apps and Started Building an Engine in Flutter.''} \quad
+    \textit{``I Built a Python Learning App From a Hospital Bed.''} \\[1pt]
+    \href{https://medium.com/@bhanu.r.nagpure.8082}{\underline{medium.com/@bhanu.r.nagpure.8082}}
+    \hspace{0.6em}
+    LinkedIn learn-in-public: hackathon recaps, Play shipping, on-device LLM notes.
+  }
+\resumeSubHeadingListEnd
+\vspace{-4pt}
+
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Globalink Research Intern}{Apr 2024 -- Oct 2024}
+    {Mitacs / Athabasca University}{Alberta, Canada}
+    \resumeItemListStart
+      \resumeItem{Flutter field-trip app (Android, iOS, web); BERT/Transformers prototype; TRESL Lab symposium talk.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Software Developer Intern}{Oct 2022 -- May 2024}
+    {BETIC-GHRCE}{Nagpur, India}
+    \resumeItemListStart
+      \resumeItem{Android dental-screening with MediaPipe FaceMesh; contributed to granted TMJ patent IN 579268.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-4pt}
+
+\section{Education, patents \& awards}
+\resumeSubHeadingListStart
+  \item\small{
+    \textbf{B.Tech CSE}, G H Raisoni College of Engineering, Nagpur. CGPA 8.7 / 10. Dec 2021 -- Jun 2025. \\[1pt]
+    \textbf{Patent (granted):} TMJ examination tool, India IN 579268, issued Jan 2026. \textbf{Pending:} AI portable dental detection, App.\ 202421006731. \\[1pt]
+    \textbf{Papers:} ACM ICACS 2024 (CV + robotics). IGI Global 2024 (wearable safety). \textbf{Awards:} Avishkar 2024 (3rd); BIREC E-YUVA grant; MEDIC 2022 (IIT Bombay).
+  }
+\resumeSubHeadingListEnd
+
+\end{document}
